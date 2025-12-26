@@ -1,11 +1,62 @@
+# Space Invaders Game
 
-Hi! 👋
+A classic Space Invaders game implemented in Python using Pygame.
 
-You've opened the IDE Sandbox, an environment that you can access on "readme" and "code-along" lessons in Learn. It's a great place to experiment with code! 🎉
+## Features
 
-*IMPORTANT*
-Saving varies by the type of work you are doing:
--- Most of the work you do in the Sandbox is automatically saved on your behalf to the `learn-co-sandbox` repository in your GitHub account. Please DO NOT touch this repository in GitHub. Doing so will affect your Sandbox experience, and potentially cause your work to fall out of sync.
--- *Git repositories that you clone into the Sandbox are NOT automatically saved.* In this case, you are responsible for committing and pushing your work to GitHub. 
+- Player-controlled spaceship
+- 50 enemy invaders arranged in rows
+- Shooting mechanics for both player and enemies
+- Score tracking system
+- Lives system (3 lives)
+- Game over and win conditions
+- Simple and intuitive controls
 
-To learn more about the Sandbox, please visit http://help.learn.co/technical-support/learn-ide-in-browser/ide-in-browser-sandbox
+## Installation
+
+1. Install Python 3.x if you haven't already
+2. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to Play
+
+Run the game with:
+
+```bash
+python space_invaders.py
+```
+
+### Controls
+
+- **Left/Right Arrow Keys**: Move your spaceship
+- **Space**: Shoot bullets
+- **R**: Restart game (when game over or won)
+- **ESC**: Quit game
+
+### Objective
+
+- Destroy all enemy invaders before they reach you
+- Avoid enemy bullets
+- You have 3 lives
+- Each enemy destroyed gives you 10 points
+
+### Game Over Conditions
+
+- Lose all 3 lives
+- Enemies reach your position
+
+### Win Condition
+
+- Destroy all 50 enemy invaders
+
+## Game Elements
+
+- **Green Ship**: Your spaceship
+- **Red Rectangles**: Enemy invaders
+- **Green Bullets**: Your bullets
+- **Yellow Bullets**: Enemy bullets
+
+Enjoy the game!
